@@ -20,8 +20,8 @@
  * A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
  * @author Stewart Orr <stewart.orr@gmail.com>
- * @version 2.0
- * @copyright Copyright Stewart Orr 2025
+ * @version 2.0.2
+ * @copyright Copyright Stewart Orr 2026
  */
 
 define('SMUSHIT_MAX_FILE_SIZE', 5242880); // 5Mb maximum filesize set by resmushit
@@ -80,7 +80,7 @@ if (!empty($input) && file_exists(MODX_BASE_PATH . $input)) {
 
 	if ($smushit = $modx->getObject('modSmushit', ['src' => $input])) {
 		// Check if image is same in case image was replaced
-		if (filesize(MODX_BASE_PATH . $input) == $smushit->original) {
+		if (filesize(MODX_BASE_PATH . $input) == $smushit->optimised) {
 			return $smushit->dest;
 		}
 	}
@@ -113,7 +113,7 @@ if (!empty($input) && file_exists(MODX_BASE_PATH . $input)) {
 	curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
 	curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 5);
 	curl_setopt($ch, CURLOPT_POSTFIELDS, $data);
-	curl_setopt($ch, CURLOPT_USERAGENT, 'MODX Extra SmushIt/2.0.1 (https://extras.modx.com/package/smushit)');
+	curl_setopt($ch, CURLOPT_USERAGENT, 'MODX Extra SmushIt/2.0.2 (https://extras.modx.com/package/smushit)');
 	curl_setopt($ch, CURLOPT_REFERER, $site_url);
 	curl_setopt($ch, CURLOPT_FAILONERROR, true);
 	curl_setopt($ch, CURLOPT_HTTP_VERSION, CURL_HTTP_VERSION_1_1);

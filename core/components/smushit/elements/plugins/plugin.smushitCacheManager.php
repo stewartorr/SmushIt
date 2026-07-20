@@ -20,8 +20,8 @@
  * A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
  * @author Stewart Orr <stewart.orr@gmail.com>
- * @version 2.0
- * @copyright Copyright Stewart Orr 2025
+ * @version 2.0.2
+ * @copyright Copyright Stewart Orr 2026
  */
 
 // Placeholder for 'OnSiteRefresh'

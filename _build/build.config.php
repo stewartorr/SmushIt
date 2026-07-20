@@ -10,7 +10,7 @@
 define('PKG_NAME','Smushit');
 define('PKG_NAMESPACE', 'smushit');
 define('PKG_NAME_LOWER', strtolower(PKG_NAME));
-define('PKG_VERSION','2.0.1');
+define('PKG_VERSION','2.0.2');
 define('PKG_RELEASE','pl');
 
 $root = dirname(dirname(__FILE__)).'/';

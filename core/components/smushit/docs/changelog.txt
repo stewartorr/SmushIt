@@ -1,5 +1,9 @@
 Changelog for SmushIt package.
 
+SmushIt 2.0.2 - 20/06/2026
+=====================================
+- Fix bug with file size comparison not correctly serving optimised images.
+
 SmushIt 2.0.1 - 02/01/2026
 =====================================
 - Fix incorrect build not including CMP assets
